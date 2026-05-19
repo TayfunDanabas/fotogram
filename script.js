@@ -15,6 +15,7 @@ const imageTags = [
   "Schneebedeckte Berglandschaft",
   "Ein Baum im Schnee",
 ];
+
 const imageTitle = [
   "Eisberglandschaft",
   "Stadt in der Nacht",
@@ -29,6 +30,7 @@ const imageTitle = [
   "Berglandschaft",
   "Baum im Schnee",
 ];
+
 function renderPhotos() {
   for (let i = 1; i <= imageTags.length; i++) {
     photoRef.innerHTML += `
@@ -38,11 +40,13 @@ function renderPhotos() {
         `;
   }
 }
+
 function openDialog(i) {
   dialogRef.showModal();
   document.body.classList.add("no-scroll");
   renderDialog(i);
 }
+
 function renderDialog(i) {
   dialogRef.innerHTML = `
         <div class="dialog-content" onclick="event.stopPropagation()">
@@ -69,6 +73,7 @@ function renderDialog(i) {
         </div>
     `;
 }
+
 function nextImage(i) {
   i++;
   if (i > imageTags.length) {
@@ -76,6 +81,7 @@ function nextImage(i) {
   }
   renderDialog(i);
 }
+
 function previousImage(i) {
   i--;
   if (i < 1) {
@@ -83,6 +89,7 @@ function previousImage(i) {
   }
   renderDialog(i);
 }
+
 function closeDialog() {
   dialogRef.close();
   document.body.classList.remove("no-scroll");
