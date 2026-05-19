@@ -64,6 +64,9 @@ h1 {
 
     cursor: pointer;
 }
+.photo:hover {
+    transform: scale(1.05);
+}
 
 .photo img {
     width: 100%;
@@ -160,6 +163,11 @@ dialog::backdrop {
 .dialog-bottom span {
     color: white;
     font-family: 'Figtree';
+    width: 38px;
+    text-align: center;
+}
+.no-scroll {
+  overflow: hidden;
 }
 
 .arrow-btn,
@@ -168,6 +176,12 @@ dialog::backdrop {
     border: none;
 
     cursor: pointer;
+}
+.arrow-btn:hover {
+    filter:brightness(2);
+}
+.close-btn:hover {
+    filter: invert(0.5);
 }
 
 .arrow-btn img {
