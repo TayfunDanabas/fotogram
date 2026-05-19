@@ -1,0 +1,273 @@
+* {
+    margin: 0;
+    box-sizing: border-box;
+}
+
+html {
+    height: 100%;
+}
+
+body {
+    height: 100%;
+    background-color: rgba(6, 23, 30, 1);
+
+    display: flex;
+    flex-direction: column;
+}
+
+.header {
+    background-color: rgba(9, 33, 42, 1);
+
+    display: flex;
+    justify-content: center;
+}
+
+.header-content {
+    width: 100%;
+    padding: 20px 0 20px 120px;
+}
+
+.main {
+    flex: 1;
+}
+
+h1 {
+    color: white;
+    text-align: center;
+
+    padding: 160px 30px 80px 30px;
+
+    font-family: 'Figtree';
+}
+
+#photos {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+
+    gap: 16px;
+
+    padding: 0 16px 120px 16px;
+}
+
+.photo {
+    width: 150px;
+    height: 150px;
+
+    border-radius: 16px;
+    overflow: hidden;
+
+    border: 2px solid rgba(18, 70, 88, 1);
+
+    cursor: pointer;
+}
+
+.photo img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+}
+
+.footer {
+    background-image: url(./assets/FOOTER_BACKGROUND.svg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+
+    min-height: 128px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.footer-images {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    gap: 16px;
+}
+
+.footer-image-one {
+    width: 225px;
+}
+
+.footer-image-two {
+    width: 130px;
+}
+
+dialog {
+    margin: auto;
+
+    width: 700px;
+    max-width: 90%;
+
+    background-color: rgba(9, 33, 42, 1);
+
+    border: none;
+    border-radius: 40px;
+    padding: 0;
+}
+
+dialog::backdrop {
+    background: rgba(0, 0, 0, 0.5);
+}
+
+.dialog-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.dialog-header {
+    width: 100%;
+    padding-left: 64px;
+    padding-right: 64px;
+    padding-top: 56px;
+    padding-bottom: 48px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.dialog-header h2 {
+    color: white;
+    font-family: 'Figtree';
+}
+
+.dialog-image {
+    width: 560px;
+    height: 384px;
+
+    object-fit: cover;
+}
+
+.dialog-bottom {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 32px;
+    padding-top: 48px;
+    padding-bottom: 56px;
+}
+
+.dialog-bottom span {
+    color: white;
+    font-family: 'Figtree';
+}
+
+.arrow-btn,
+.close-btn {
+    background: transparent;
+    border: none;
+
+    cursor: pointer;
+}
+
+.arrow-btn img {
+    width: 60px;
+}
+
+.close-btn img {
+    width: 24px;
+}
+
+@media(max-width:768px) {
+
+    .header-content {
+        display: flex;
+        justify-content: center;
+
+        padding: 20px 0;
+    }
+
+    h1 {
+        padding: 40px 30px 55px 30px;
+    }
+
+    #photos {
+        padding: 0 16px 80px 16px;
+    }
+
+    #dialog {
+        max-width: 340px;
+        margin: auto;
+    }
+
+    .dialog-content {
+        padding: 0;
+        width: 100%;
+        max-width: 320px;
+        margin: auto;
+    }
+
+    .dialog-header {
+        display: flex;
+        flex-direction: column-reverse;
+        gap: 8px;
+        max-width: 280px;
+        padding-left: 0;
+        padding-right: 0;
+        padding-top: 32px;
+    }
+
+    .close-btn {
+        align-self: flex-end;
+    }
+
+    .dialog-header h2 {
+        align-self: flex-start;
+    }
+
+    .dialog-image {
+        width: 300px;
+        height: 375px;
+    }
+
+    .arrow-btn {
+        width: 60px;
+        height: 60px;
+    }
+
+    .dialog-bottom {
+        padding-bottom: 32px;
+        padding-left: 41px;
+        padding-right: 41px;
+    }
+}
+
+@media (min-width:1680px) {
+
+    .header-content {
+        max-width: 1440px;
+
+        padding: 20px 0;
+    }
+}
+@media(max-width:390px) {
+
+    #dialog {
+        max-width: 300px;
+    }
+
+    .dialog-content {
+        width: 100%;
+        max-width: 320px;
+    }
+
+    .dialog-image {
+        width: 260px;
+        height: 325px;
+    }
+
+    .dialog-bottom {
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+    .dialog-header {
+        padding-left: 10px;
+        padding-right: 10px;
+    }
+}
